@@ -35,7 +35,7 @@ function availableHours(){
   if(!state.date)return[];
   const day=new Date(`${state.date}T12:00:00`).getDay();
   if(day===0||day===1)return[];
-  const start=day===6?8:9,end=day===6?17:19;
+  const start=day===6?8:9,end=19;
   const result=[];
   for(let h=start;h<end;h++) for(const m of [0,30]) result.push(`${pad(h)}:${pad(m)}`);
   return result;
