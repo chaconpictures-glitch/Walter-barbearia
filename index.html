@@ -8,13 +8,13 @@
   <title>Walter Barbearia — Seu estilo, no seu horário</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Walter Barbearia, início">
-      <span class="brand-mark">W</span>
+      <img class="brand-logo" src="assets/logo-walter.jpg" alt="">
       <span>WALTER <small>BARBEARIA</small></span>
     </a>
     <nav aria-label="Navegação principal">
@@ -57,31 +57,37 @@
         <p>Do clássico ao contemporâneo, cada atendimento é pensado para valorizar quem você é.</p>
       </div>
       <div class="service-grid">
-        <article class="service-card" data-service="Corte tradicional">
-          <span class="service-number">01</span><div class="service-icon">✂</div>
-          <h3>Corte tradicional</h3><p>Corte personalizado, acabamento e finalização.</p>
-          <div><strong>R$ 45</strong><small>45 min</small></div>
+        <article class="service-card" data-service="Corte infantil">
+          <span class="service-number">01</span><img class="service-photo" src="assets/servico-infantil.jpg" alt="Exemplo de corte infantil" loading="lazy">
+          <h3>Corte infantil</h3><p>Cuidado, paciência e acabamento pensado para os pequenos.</p>
+          <div><strong>R$ 55</strong><small>45 min</small></div>
           <button type="button">Agendar este serviço →</button>
         </article>
-        <article class="service-card featured" data-service="Corte + Barba">
-          <span class="tag">Mais escolhido</span><span class="service-number">02</span><div class="service-icon">♜</div>
-          <h3>Corte + Barba</h3><p>Experiência completa com toalha quente e acabamento.</p>
-          <div><strong>R$ 75</strong><small>1h 15 min</small></div>
+        <article class="service-card" data-service="Barba">
+          <span class="service-number">02</span><img class="service-photo" src="assets/servico-barba.jpg" alt="Exemplo de barba designer" loading="lazy">
+          <h3>Barba</h3><p>Barba designer com desenho, alinhamento e acabamento preciso.</p>
+          <div><strong>R$ 55</strong><small>40 min</small></div>
           <button type="button">Agendar este serviço →</button>
         </article>
-        <article class="service-card" data-service="Barba completa">
-          <span class="service-number">03</span><div class="service-icon">⌁</div>
-          <h3>Barba completa</h3><p>Modelagem, toalha quente, navalha e hidratação.</p>
-          <div><strong>R$ 40</strong><small>35 min</small></div>
+        <article class="service-card featured" data-service="Combo Barba + Cabelo">
+          <span class="tag">Mais escolhido</span><span class="service-number">03</span>
+          <img class="service-photo" src="assets/servico-combo.jpg" alt="Exemplo de combo barba e cabelo" loading="lazy">
+          <h3>Combo Barba + Cabelo</h3><p>Experiência completa para renovar o corte e a barba.</p>
+          <div><strong>R$ 90</strong><small>1h 15 min</small></div>
           <button type="button">Agendar este serviço →</button>
         </article>
-        <article class="service-card" data-service="Pezinho">
-          <span class="service-number">04</span><div class="service-icon">⌇</div>
-          <h3>Pezinho</h3><p>Contorno e acabamento para manter o visual em dia.</p>
-          <div><strong>R$ 20</strong><small>20 min</small></div>
+        <article class="service-card" data-service="Corte High Fade">
+          <span class="service-number">04</span><img class="service-photo" src="assets/servico-high-fade.jpg" alt="Exemplo de corte High Fade" loading="lazy">
+          <h3>Corte High Fade</h3><p>Degradê alto com transição limpa e acabamento detalhado.</p>
+          <div><strong>R$ 55</strong><small>45 min</small></div>
           <button type="button">Agendar este serviço →</button>
         </article>
       </div>
+      <aside class="product-highlight">
+        <img src="assets/produto-oleo.jpg" alt="Óleo bálsamo para barba, 30 ml" loading="lazy">
+        <div><p class="eyebrow">Cuidados em casa</p><h3>Óleo para Barba · 30 ml</h3><p>Óleo bálsamo para hidratar, alinhar e manter a barba bem cuidada.</p></div>
+        <strong>R$ 59</strong>
+      </aside>
     </section>
 
     <section class="booking-section" id="agendar">
@@ -137,7 +143,7 @@
   </main>
 
   <footer id="contato">
-    <div class="brand footer-brand"><span class="brand-mark">W</span><span>WALTER <small>BARBEARIA</small></span></div>
+    <div class="brand footer-brand"><img class="brand-logo" src="assets/logo-walter.jpg" alt=""><span>WALTER <small>BARBEARIA</small></span></div>
     <div><small>ENDEREÇO</small><p>Rua Exemplo, 123 — Centro<br>São Paulo — SP</p></div>
     <div><small>HORÁRIOS</small><p>Terça a sexta: 09h às 19h<br>Sábado: 08h às 17h</p></div>
     <div><small>CONTATO</small><p>(11) 99999-9999<br>@walterbarbearia</p></div>
@@ -146,7 +152,7 @@
 
   <dialog id="admin-dialog">
     <div class="admin-shell">
-      <header><div class="brand"><span class="brand-mark">W</span><span>PAINEL <small>WALTER BARBEARIA</small></span></div><button class="dialog-close" aria-label="Fechar">×</button></header>
+      <header><div class="brand"><img class="brand-logo" src="assets/logo-walter.jpg" alt=""><span>PAINEL <small>WALTER BARBEARIA</small></span></div><button class="dialog-close" aria-label="Fechar">×</button></header>
       <div class="admin-login">
         <p class="eyebrow">Área restrita</p><h2>Olá, Walter.</h2><p>Entre para visualizar e organizar sua agenda.</p>
         <form id="login-form"><label>Senha<input id="admin-password" type="password" placeholder="Use 1234 para demonstração" required></label><p class="login-error"></p><button class="btn btn-gold" type="submit">Entrar no painel</button></form>

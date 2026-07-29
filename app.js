@@ -1,8 +1,8 @@
 const SERVICES=[
-  {name:"Corte tradicional",price:45,duration:45},
-  {name:"Corte + Barba",price:75,duration:75},
-  {name:"Barba completa",price:40,duration:35},
-  {name:"Pezinho",price:20,duration:20}
+  {name:"Corte infantil",price:55,duration:45},
+  {name:"Barba",price:55,duration:40},
+  {name:"Combo Barba + Cabelo",price:90,duration:75},
+  {name:"Corte High Fade",price:55,duration:45}
 ];
 const STORAGE_KEY="walter-bookings-v1";
 const $=(s,el=document)=>el.querySelector(s);
