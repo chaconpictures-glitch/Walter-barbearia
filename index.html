@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agende seu corte na Walter Barbearia de forma rápida e segura.">
+  <meta name="theme-color" content="#10100f">
+  <title>Walter Barbearia — Seu estilo, no seu horário</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Walter Barbearia, início">
+      <span class="brand-mark">W</span>
+      <span>WALTER <small>BARBEARIA</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">A barbearia</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="btn btn-outline admin-open" type="button">Área do barbeiro</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img src="assets/hero-barbearia.png" alt="Barbeiro realizando um corte de cabelo" fetchpriority="high">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Corte. Barba. Atitude.</p>
+        <h1>Seu estilo,<br><em>no seu horário.</em></h1>
+        <p>Atendimento com hora marcada, técnica apurada e a experiência que você merece.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#agendar">Agendar agora <span>→</span></a>
+          <a class="text-link" href="#servicos">Conhecer serviços</a>
+        </div>
+        <div class="hero-proof">
+          <span class="stars">★★★★★</span>
+          <span><strong>4,9</strong> • mais de 180 clientes satisfeitos</span>
+        </div>
+      </div>
+      <div class="open-card"><i></i><span>Aberto hoje<br><strong>09:00 às 19:00</strong></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Diferenciais">
+      <div><span>✦</span><p><strong>Horário reservado</strong>Sem fila, sem espera</p></div>
+      <div><span>♜</span><p><strong>Profissional experiente</strong>Cuidado em cada detalhe</p></div>
+      <div><span>✓</span><p><strong>Confirmação imediata</strong>Agende em menos de 1 minuto</p></div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="section-heading">
+        <div><p class="eyebrow">O que fazemos</p><h2>Serviços para<br><em>todo estilo.</em></h2></div>
+        <p>Do clássico ao contemporâneo, cada atendimento é pensado para valorizar quem você é.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card" data-service="Corte tradicional">
+          <span class="service-number">01</span><div class="service-icon">✂</div>
+          <h3>Corte tradicional</h3><p>Corte personalizado, acabamento e finalização.</p>
+          <div><strong>R$ 45</strong><small>45 min</small></div>
+          <button type="button">Agendar este serviço →</button>
+        </article>
+        <article class="service-card featured" data-service="Corte + Barba">
+          <span class="tag">Mais escolhido</span><span class="service-number">02</span><div class="service-icon">♜</div>
+          <h3>Corte + Barba</h3><p>Experiência completa com toalha quente e acabamento.</p>
+          <div><strong>R$ 75</strong><small>1h 15 min</small></div>
+          <button type="button">Agendar este serviço →</button>
+        </article>
+        <article class="service-card" data-service="Barba completa">
+          <span class="service-number">03</span><div class="service-icon">⌁</div>
+          <h3>Barba completa</h3><p>Modelagem, toalha quente, navalha e hidratação.</p>
+          <div><strong>R$ 40</strong><small>35 min</small></div>
+          <button type="button">Agendar este serviço →</button>
+        </article>
+        <article class="service-card" data-service="Pezinho">
+          <span class="service-number">04</span><div class="service-icon">⌇</div>
+          <h3>Pezinho</h3><p>Contorno e acabamento para manter o visual em dia.</p>
+          <div><strong>R$ 20</strong><small>20 min</small></div>
+          <button type="button">Agendar este serviço →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="agendar">
+      <div class="booking-intro">
+        <p class="eyebrow">Agendamento online</p>
+        <h2>Reserve seu horário<br>em <em>poucos passos.</em></h2>
+        <p>Escolha o serviço, encontre o melhor horário e pronto. Sua confirmação aparece na hora.</p>
+        <ol>
+          <li class="active"><span>1</span><div><strong>Escolha o serviço</strong><small>O que vamos fazer hoje?</small></div></li>
+          <li><span>2</span><div><strong>Data e horário</strong><small>Quando fica melhor para você?</small></div></li>
+          <li><span>3</span><div><strong>Seus dados</strong><small>Para confirmar a reserva</small></div></li>
+        </ol>
+      </div>
+      <div class="booking-card">
+        <div class="booking-progress"><span style="width:33%"></span></div>
+        <form id="booking-form">
+          <div class="form-step active" data-step="1">
+            <p class="step-label">PASSO 1 DE 3</p><h3>Qual serviço você deseja?</h3>
+            <div class="service-options" id="service-options"></div>
+            <button class="btn btn-dark next-step" type="button" disabled>Continuar <span>→</span></button>
+          </div>
+          <div class="form-step" data-step="2">
+            <button class="back-step" type="button">← Voltar</button><p class="step-label">PASSO 2 DE 3</p><h3>Escolha uma data e horário</h3>
+            <label>Data<input id="booking-date" type="date" required></label>
+            <p class="field-label">Horários disponíveis</p>
+            <div class="time-grid" id="time-grid"></div>
+            <button class="btn btn-dark next-step" type="button" disabled>Continuar <span>→</span></button>
+          </div>
+          <div class="form-step" data-step="3">
+            <button class="back-step" type="button">← Voltar</button><p class="step-label">PASSO 3 DE 3</p><h3>Confirme seus dados</h3>
+            <div class="summary-box" id="booking-summary"></div>
+            <label>Nome completo<input id="client-name" type="text" placeholder="Como podemos chamar você?" autocomplete="name" required></label>
+            <label>WhatsApp<input id="client-phone" type="tel" placeholder="(11) 99999-9999" autocomplete="tel" required></label>
+            <button class="btn btn-gold submit-booking" type="submit">Confirmar agendamento <span>✓</span></button>
+            <small class="privacy">Seus dados serão usados apenas para este agendamento.</small>
+          </div>
+        </form>
+        <div class="booking-success" hidden>
+          <div class="success-icon">✓</div><p class="eyebrow">Tudo certo</p><h3>Horário reservado!</h3>
+          <p id="success-message"></p><div class="summary-box" id="success-summary"></div>
+          <button class="btn btn-dark" id="new-booking" type="button">Fazer outro agendamento</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="about-image"><img src="assets/hero-barbearia.png" alt="Ambiente da Walter Barbearia" loading="lazy"><span>+10<small>anos de<br>experiência</small></span></div>
+      <div><p class="eyebrow">Mais que um corte</p><h2>Uma pausa na rotina.<br><em>Um cuidado com você.</em></h2>
+        <p>Na Walter Barbearia, tradição e técnica se encontram para criar uma experiência sem pressa, com atenção aos detalhes e conversa boa.</p>
+        <blockquote>“Meu compromisso é que você saia daqui se sentindo a sua melhor versão.”<cite>— Walter, barbeiro</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="brand footer-brand"><span class="brand-mark">W</span><span>WALTER <small>BARBEARIA</small></span></div>
+    <div><small>ENDEREÇO</small><p>Rua Exemplo, 123 — Centro<br>São Paulo — SP</p></div>
+    <div><small>HORÁRIOS</small><p>Terça a sexta: 09h às 19h<br>Sábado: 08h às 17h</p></div>
+    <div><small>CONTATO</small><p>(11) 99999-9999<br>@walterbarbearia</p></div>
+    <p class="copyright">© 2026 Walter Barbearia. Todos os direitos reservados.</p>
+  </footer>
+
+  <dialog id="admin-dialog">
+    <div class="admin-shell">
+      <header><div class="brand"><span class="brand-mark">W</span><span>PAINEL <small>WALTER BARBEARIA</small></span></div><button class="dialog-close" aria-label="Fechar">×</button></header>
+      <div class="admin-login">
+        <p class="eyebrow">Área restrita</p><h2>Olá, Walter.</h2><p>Entre para visualizar e organizar sua agenda.</p>
+        <form id="login-form"><label>Senha<input id="admin-password" type="password" placeholder="Use 1234 para demonstração" required></label><p class="login-error"></p><button class="btn btn-gold" type="submit">Entrar no painel</button></form>
+      </div>
+      <div class="admin-dashboard" hidden>
+        <div class="admin-title"><div><p class="eyebrow">Visão geral</p><h2>Agenda do dia</h2></div><button class="btn btn-outline" id="logout" type="button">Sair</button></div>
+        <label class="admin-date">Visualizar data<input type="date" id="admin-date"></label>
+        <div class="stats">
+          <article><small>AGENDAMENTOS</small><strong id="stat-count">0</strong></article>
+          <article><small>FATURAMENTO PREVISTO</small><strong id="stat-revenue">R$ 0</strong></article>
+          <article><small>PRÓXIMO CLIENTE</small><strong id="stat-next">—</strong></article>
+        </div>
+        <div class="admin-actions"><h3>Horários</h3><button class="btn btn-dark" id="block-time" type="button">+ Bloquear horário</button></div>
+        <div id="agenda-list" class="agenda-list"></div>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
