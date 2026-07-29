@@ -1,7 +1,7 @@
 const SERVICES=[
   {name:"Corte infantil",price:55,duration:45},
   {name:"Barba",price:55,duration:40},
-  {name:"Combo Barba + Cabelo",price:90,duration:75},
+  {name:"Combo Barba + Cabelo",price:90,oldPrice:110,duration:75},
   {name:"Corte High Fade",price:55,duration:45}
 ];
 const STORAGE_KEY="walter-bookings-v1";
@@ -17,7 +17,7 @@ const saveBookings=data=>localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
 const toast=message=>{const el=$(".toast");el.textContent=message;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2600)};
 
 function renderServiceOptions(){
-  $("#service-options").innerHTML=SERVICES.map((s,i)=>`<button class="service-option" type="button" data-index="${i}"><span class="radio"></span><span><strong>${s.name}</strong><small>${s.duration} minutos</small></span><b>${money(s.price)}</b></button>`).join("");
+  $("#service-options").innerHTML=SERVICES.map((s,i)=>`<button class="service-option" type="button" data-index="${i}"><span class="radio"></span><span><strong>${s.name}</strong><small>${s.duration} minutos${s.oldPrice?" · oferta de "+money(s.oldPrice):""}</small></span><span class="option-price">${s.oldPrice?`<del>${money(s.oldPrice)}</del>`:""}<b>${money(s.price)}</b></span></button>`).join("");
 }
 function selectService(index){
   state.service=SERVICES[index];
@@ -63,7 +63,7 @@ function renderTimes(){
 function renderSummary(){
   const productLine=state.reserveProduct?`<br>+ Óleo para Barba · retirada na loja • ${money(59)}`:"";
   const total=state.service.price+(state.reserveProduct?59:0);
-  $("#booking-summary").innerHTML=`<strong>${state.service.name}</strong><br>${fmtDate(state.date)}, às <strong>${state.time}</strong><br>${state.service.duration} min • ${money(state.service.price)}${productLine}<br><strong>Total previsto: ${money(total)}</strong>`;
+  $("#booking-summary").innerHTML=`<strong>${state.service.name}</strong>${state.service.oldPrice?` <span class="summary-discount">de <del>${money(state.service.oldPrice)}</del> por ${money(state.service.price)}</span>`:""}<br>${fmtDate(state.date)}, às <strong>${state.time}</strong><br>${state.service.duration} min • ${money(state.service.price)}${productLine}<br><strong>Total previsto: ${money(total)}</strong>`;
 }
 function resetBooking(){
   state.service=null;state.date="";state.time="";state.reserveProduct=false;
