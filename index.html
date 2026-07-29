@@ -85,8 +85,8 @@
       </div>
       <aside class="product-highlight">
         <img src="assets/produto-oleo.jpg" alt="Óleo bálsamo para barba, 30 ml" loading="lazy">
-        <div><p class="eyebrow">Cuidados em casa</p><h3>Óleo para Barba · 30 ml</h3><p>Óleo bálsamo para hidratar, alinhar e manter a barba bem cuidada.</p></div>
-        <strong>R$ 59</strong>
+        <div><p class="eyebrow">Cuidados em casa</p><h3>Óleo para Barba · 30 ml</h3><p>Óleo bálsamo para hidratar, alinhar e manter a barba bem cuidada. Reserve online e retire na loja.</p></div>
+        <div class="product-action"><strong>R$ 59</strong><button class="btn btn-dark" id="reserve-product" type="button">Reservar para retirar</button></div>
       </aside>
     </section>
 
@@ -119,6 +119,11 @@
           <div class="form-step" data-step="3">
             <button class="back-step" type="button">← Voltar</button><p class="step-label">PASSO 3 DE 3</p><h3>Confirme seus dados</h3>
             <div class="summary-box" id="booking-summary"></div>
+            <label class="product-addon">
+              <input id="reserve-oil" type="checkbox">
+              <img src="assets/produto-oleo.jpg" alt="">
+              <span><strong>Reservar Óleo para Barba · 30 ml</strong><small>+ R$ 59 · Retirada e pagamento na loja</small></span>
+            </label>
             <label>Nome completo<input id="client-name" type="text" placeholder="Como podemos chamar você?" autocomplete="name" required></label>
             <label>WhatsApp<input id="client-phone" type="tel" placeholder="(11) 99999-9999" autocomplete="tel" required></label>
             <button class="btn btn-gold submit-booking" type="submit">Confirmar agendamento <span>✓</span></button>
