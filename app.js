@@ -43,11 +43,8 @@ function availableHours(){
 const timeToMinutes=time=>{const [hours,minutes]=time.split(":").map(Number);return hours*60+minutes};
 function isUnavailable(time){
   if(!state.service)return true;
-  const day=new Date(`${state.date}T12:00:00`).getDay();
-  const closeMinutes=19*60;
   const candidateStart=timeToMinutes(time);
   const candidateEnd=candidateStart+state.service.duration;
-  if(candidateEnd>closeMinutes)return true;
   return getBookings().some(b=>{
     if(b.date!==state.date||b.status==="cancelado")return false;
     const bookedStart=timeToMinutes(b.time);
